@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200">
+  <!-- Hexágono externo em azul escuro -->
+  <polygon points="100,10 180,55 180,145 100,190 20,145 20,55" fill="#1D2D50"></polygon>
+
+  <!-- Hexágono interno em verde água (aumentado) -->
+  <polygon points="100,40 160,75 160,125 100,160 40,125 40,75" fill="none" stroke="#2EC4B6" stroke-width="2"></polygon>
+
+  <!-- Face superior do cubo (ajustada ao novo tamanho) -->
+  <polygon points="100,40 160,75 100,110 40,75" fill="#2EC4B6" fill-opacity="0.2" stroke="#2EC4B6" stroke-width="2"></polygon>
+</svg>
